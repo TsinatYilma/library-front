@@ -17,7 +17,7 @@ export async function addBook(book: {
   });
 
   if (!res.ok) throw new Error("Failed to add book");
-  else console.log("GOD DAMN! IT WORKED :)");
+  else console.log("GOD DAMN! IT WORKED :)", res);
   return res.json();
 }
 
